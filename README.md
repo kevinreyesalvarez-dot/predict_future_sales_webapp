@@ -111,17 +111,23 @@ limpieza del Proyecto #1 (precios ≤ 0 imputados, duplicados eliminados, tienda
   ID.
 
 ## Evidencias
-
 Capturas en `docs/capturas/`:
 
-| Captura | Muestra |
-|---|---|
-| `01_dashboard.png` | Dashboard sin filtros: KPIs y evolución mensual |
-| `02_dashboard_filtros.png` | Dashboard con filtros (variación vs total) y gráficos |
-| `03_prediccion_una.png` | Formulario de una combinación |
-| `04_modal_una.png` | Modal con predicción, fecha y UUID |
-| `05_prediccion_varias.png` | Matriz de varias combinaciones |
-| `06_modal_varias.png` | Modal con la tabla de resultados |
+**Dashboard sin filtros**
+![Dashboard](docs/capturas/01_dashboard.png)
+
+**Dashboard con filtros**
+![Dashboard con filtros](docs/capturas/02_dashboard_filtros.png)
+
+**Predicción de una combinación**
+![Formulario](docs/capturas/03_prediccion_una.png)
+![Resultado](docs/capturas/04_modal_una.png)
+
+**Predicción de varias combinaciones**
+![Matriz](docs/capturas/05_prediccion_varias.png)
+![Resultados](docs/capturas/06_modal_varias.png)
+
+
 
 ## Convenciones
 
