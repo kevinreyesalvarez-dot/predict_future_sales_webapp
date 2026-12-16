@@ -1,0 +1,16 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+# Datos originales de Kaggle: NO se suben (sales_train.csv pesa > 90 MB)
+data/raw/
+*.zip
+# Python
+__pycache__/
+*.py[cod]
+# Editor / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.streamlit/secrets.toml
